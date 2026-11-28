@@ -12,14 +12,8 @@ class HomePage extends StatelessWidget {
         backgroundColor: Colors.black,
         foregroundColor: Colors.white,
       ),
-      body: Center(
-        child: Container(
-          child: Text(
-            'Welcome to learning Flutter!',
-            style: TextStyle(fontSize: 24),
-          ),
-        ),
-      ),
+      body: ListView.builder(itemBuilder: )
+    
       drawer: MyDrawar(),
       // drawer: ,
     );
